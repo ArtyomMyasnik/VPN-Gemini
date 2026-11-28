@@ -3,11 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
+vless://00c0621e-d572-4418-918b-6164dedc9ed8@154.12.51.3:46852?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=jjO2DIjk_I_Y0vni4NHSa0pXW0Qzj6b4uzjaL_R3LEY&security=reality&sid=5c38ea68fb4a1725&sni=www.amd.com&type=tcp#🇺🇸 США NetLab Global
 vless://131e581e-42c2-474d-a22f-91d19f5b4652@141.193.213.20:8443?encryption=none&fp=firefox&host=sg16.gigaray.store&path=/gigaray&security=tls&sni=sg16.gigaray.store&type=ws#🇸🇬 Сингапур Akamai Technologies, Inc.
-vless://81f705b5-9039-4adf-8671-783095bba0e8@69.5.174.78:443?encryption=none&extra={"xPaddingBytes":"100-1000"}&fp=firefox&path=/api/v1/sync&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=www.shikoku-np.co.jp&type=xhttp#🇯🇵 Япония 1 Hydra Communications Ltd
-vless://81f705b5-9039-4adf-8671-783095bba0e8@69.5.174.78:443?encryption=none&fp=firefox&path=/api/v1/sync&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=www.shikoku-np.co.jp&type=xhttp#🇯🇵 Япония 2 Hydra Communications Ltd
+vless://81f705b5-9039-4adf-8671-783095bba0e8@69.5.174.78:443?encryption=none&fp=firefox&path=/api/v1/sync&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=www.shikoku-np.co.jp&type=xhttp#🇯🇵 Япония 1 Hydra Communications Ltd
+vless://81f705b5-9039-4adf-8671-783095bba0e8@69.5.174.78:443?encryption=none&extra={"xPaddingBytes":"100-1000"}&fp=firefox&path=/api/v1/sync&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=www.shikoku-np.co.jp&type=xhttp#🇯🇵 Япония 2 Hydra Communications Ltd
 vless://3b0c1876-2628-4407-b328-ec7d53a58436@103.117.103.58:17486?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=-FG4W4Xws3r5fllP4n51UKg4CPoGe7KgCVLu4b_T02g&security=reality&sid=de7c6503&sni=aws.amazon.com&type=tcp#🇯🇵 Япония 3 DMIT Cloud Services
 hysteria2://5ec96249-b753-317a-b065-b67ad66b8185@14.137.237.98:60001?sni=hk01.kfc-520.com#🇭🇰 Гонконг PCCW IMS Limited
-vless://81f705b5-9039-4adf-8671-783095bba0e8@193.84.71.77:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=md4.sky-vault.top&type=tcp#🇲🇩 Молдова AVA HOST SRL
-vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@110.232.84.214:443?encryption=none&fp=firefox&path=/vless&security=tls&sni=id1vpn.jagoanip.my.id&type=ws#🇮🇩 Индонезия PT. Media Antar Nusa
 vless://81f705b5-9039-4adf-8671-783095bba0e8@95.57.50.158:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=kz2.sky-vault.top&type=tcp#🇰🇿 Казахстан JSC Kazakhtelecom
