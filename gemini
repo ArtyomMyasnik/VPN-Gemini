@@ -3,10 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
-vless://e7678b67-f1cb-4abf-af8f-7802bd40db03@104.67.77.201:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=BWt02gUm7yszz4jGkQXkMwu3Y3Ok96zcFmOeg53DCiQ&security=reality&sid=09cdf23dc9ffe76f&sni=amp-api-edge.apps.apple.com&type=tcp#🇺🇸 США Akamai Technologies, Inc.
+vless://99604a18-30df-473f-9aad-58ac518f904b@152.232.82.197:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.videobereg.cc&type=tcp#🇺🇸 США 1 B2 Net Solutions Inc.
+vless://3cdf6618-2b99-422a-b4bd-cf88b4201cac@152.232.82.197:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.videobereg.cc&type=tcp#🇺🇸 США 2 B2 Net Solutions Inc.
+vless://8af1ac56-283b-4fc5-bb33-6892498a0592@177.1.187.227:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=R4druLIO_Vb9TrkYUUWsof5S4e5kwaAjh9qQob2kLlI&security=reality&sni=ofd.ru&type=tcp#🇺🇸 США 3 GTHost
+hysteria2://nDEKfD96Ue@144.34.238.191:43812?sni=us.777678.xyz#🇺🇸 США 4 IT7 Networks Inc
 vless://131e581e-42c2-474d-a22f-91d19f5b4652@141.193.213.20:8443?encryption=none&fp=firefox&host=sg16.gigaray.store&path=/gigaray&security=tls&sni=sg16.gigaray.store&type=ws#🇸🇬 Сингапур Akamai Technologies, Inc.
-vless://6e106590-5605-4a59-8d91-d041bb419f5f@206.1.103.243:8080?encryption=none&fp=firefox&pbk=TDxRJQq0L0QR6Kl3fQ1OWAaar4ZBeq8r-hgdalvLmBg&security=reality&sid=bf&sni=aparat.com&type=tcp#🇹🇷 Турция Netlen Internet Hizmetleri Ltd. Sti.
 vless://81f705b5-9039-4adf-8671-783095bba0e8@193.84.71.77:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=md4.sky-vault.top&type=tcp#🇲🇩 Молдова AVA HOST SRL
-vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@110.232.84.214:443?encryption=none&fp=firefox&path=/vless&security=tls&sni=id1vpn.jagoanip.my.id&type=ws#🇮🇩 Индонезия 1 PT. Media Antar Nusa
-vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@110.232.84.214:443?encryption=none&fp=firefox&host=id1vpn.jagoanip.my.id&path=/vless&security=tls&sni=id1vpn.jagoanip.my.id&type=ws#🇮🇩 Индонезия 2 PT. Media Antar Nusa
 vless://81f705b5-9039-4adf-8671-783095bba0e8@95.57.50.158:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=kz2.sky-vault.top&type=tcp#🇰🇿 Казахстан JSC Kazakhtelecom
